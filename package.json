@@ -1,0 +1,33 @@
+{
+  "name": "meeting-minutes-practice",
+  "description": "You can practice writing meeting minutes using AI.",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@tailwindcss/oxide",
+      "esbuild"
+    ]
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "@google/genai": "^1.3.0",
+    "@tailwindcss/vite": "^4.1.12",
+    "clsx": "^2.1.1",
+    "lucide-preact": "^0.468.0",
+    "openai": "^4.73.1",
+    "preact": "^10.27.1",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.4"
+  }
+}
